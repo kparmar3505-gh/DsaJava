@@ -1,6 +1,6 @@
 import java.util.*;//package name is used to import the java.util package which contains the Scanner class.
 
-public class main //main is the name of the class.
+class main //main is the name of the class.
 {
     public static void main(String[] args) //main is the entry point of the program. string args[] is used to take input from the user.
     {
